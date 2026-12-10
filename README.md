@@ -1,4 +1,4 @@
-# Mochy Desktop · Demostración
+# Mochy Desktop
 
 [Español](README.md) · [English](README.en.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)
 
